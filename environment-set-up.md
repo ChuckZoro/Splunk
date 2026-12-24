@@ -9,6 +9,7 @@
 ## Proof of installation
 
 
+<img width="1710" height="1107" alt="Screenshot 2026-12-24 at 1 14 55 PM" src="https://github.com/user-attachments/assets/35ccb7ec-b816-4b59-9f27-2e3d93c780f0" />
 
 
 

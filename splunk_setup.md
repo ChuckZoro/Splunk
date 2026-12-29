@@ -36,3 +36,11 @@
 - I produced a failed login on the Windows Machine and I found it in Splunk (Event ID 4625).
 
 <img width="765" height="188" alt="Screenshot 2026-12-29 at 4 56 02 PM" src="https://github.com/user-attachments/assets/e0c22845-f41c-460a-bd06-c966f5a47552" />
+
+## Troubleshooting
+- The issues I had with this setup was learning how to navigate the interface.
+- Most of the set up is straight forward.
+
+## What I learned
+- Having Splunk on my network not only gives me real world practice using a SIEM but it also gives me much more depth into the visibility of my         network. I am really going to like having this.
+  

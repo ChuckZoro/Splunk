@@ -25,3 +25,9 @@
 
 
 <img width="1081" height="280" alt="Screenshot 2026-12-29 at 3 21 25 PM" src="https://github.com/user-attachments/assets/65f7c67b-e2cb-4799-b524-e94de3f1078c" />
+
+## Download the Universal Forwarder
+- I went to https://www.splunk.com and downloaded the forwarder.
+- You have the option to download it via the command line but I chose to download it directly from the website. In order to   download it I had to sign in using my splunk credentials.
+
+<img width="524" height="214" alt="Screenshot 2026-12-29 161833" src="https://github.com/user-attachments/assets/763a2d2a-21c8-4b73-8b0e-62595f6c5d21" />

@@ -35,4 +35,4 @@
 ## Verify the forwarder
 - I produced a failed login on the Windows Machine and I found it in Splunk (Event ID 4625).
 
-<img width="765" height="188" alt="Screenshot 2026-12-29 at 4 56 02 PM" src="https://github.com/user-attachments/assets/dbea4635-c00f-4865-a53b-30fe09df5c69" />
+

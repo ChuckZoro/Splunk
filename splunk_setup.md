@@ -31,3 +31,8 @@
 - You have the option to download it via the command line but I chose to download it directly from the website. In order to   download it I had to sign in using my splunk credentials.
 
 <img width="524" height="214" alt="Screenshot 2026-12-29 161833" src="https://github.com/user-attachments/assets/763a2d2a-21c8-4b73-8b0e-62595f6c5d21" />
+
+## Verify the forwarder
+- I produced a failed login on the Windows Machine and I found it in Splunk (Event ID 4625).
+
+<img width="765" height="188" alt="Screenshot 2026-12-29 at 4 56 02 PM" src="https://github.com/user-attachments/assets/dbea4635-c00f-4865-a53b-30fe09df5c69" />

@@ -1,10 +1,10 @@
 # Splunk Home Lab Setup
 
 ## Steps
-- Install Splunk Enterprise on Mac OS
-- Enable receiving in Splunk Enterprise (http://localhost:8000)
-- Install the Forwarder on Windows
-- Configure Windows Security log collection
+- Install Splunk Enterprise on Mac OS.
+- Enable receiving in Splunk Enterprise (http://localhost:8000).
+- Install the Forwarder on Windows.
+- Verify that Splunk is receiving the logs from the Windows host.
 
 ## Install Splunk on macOS
 - I download Splunk Enterprise from the official website: https://www.splunk.com
@@ -35,4 +35,4 @@
 ## Verify the forwarder
 - I produced a failed login on the Windows Machine and I found it in Splunk (Event ID 4625).
 
-
+<img width="765" height="188" alt="Screenshot 2026-12-29 at 4 56 02 PM" src="https://github.com/user-attachments/assets/e0c22845-f41c-460a-bd06-c966f5a47552" />

@@ -24,5 +24,4 @@
 - This step is important because enabling receiving tells splunk what port to listen on for forwarders from other computers to send their logs.
 
 
-
-
+<img width="1081" height="280" alt="Screenshot 2026-12-29 at 3 21 25 PM" src="https://github.com/user-attachments/assets/65f7c67b-e2cb-4799-b524-e94de3f1078c" />
